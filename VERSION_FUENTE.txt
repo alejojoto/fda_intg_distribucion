@@ -1,6 +1,6 @@
 Distribucion del Asistente FDA (bytecode; el codigo fuente no viaja).
-commit_fuente: 291b1d5d9d5b361b86e89eb15da10ca1632fbe13
-fecha_commit: 2026-12-01T14:28:50-03:00
+commit_fuente: b1a72c19ac7c326bd67b0bfd9dd5ace1b4e0768b
+fecha_commit: 2026-12-01T18:40:23+01:00
 canal: main
 modo_prueba_implantacion: false
 dias_pendiente_reciente_none: false
